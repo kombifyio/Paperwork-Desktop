@@ -1,0 +1,42 @@
+{
+  "schema": "kombify.windows-binary-release.v1",
+  "product_id": "paperwork",
+  "artifact_id": "windows-client",
+  "app_id": "paperwork",
+  "variant": "desktop",
+  "channel": "beta",
+  "version": "0.46.14",
+  "source_sha": "8e21d8b7ba036a40fc384024b7cbec8464959835",
+  "plan_digest": "sha256:c36e1ced0f11797e6800c45e0a3a827b472078f807a4a5d5d13f650ca8b839d6",
+  "release_id": "paperwork@0.46.14+8e21d8b7ba03",
+  "repository_id": 1404975372,
+  "assets": [
+    {
+      "name": "Paperwork-0.46.14-x64.msi",
+      "sha256": "f548e07f372dd0c21b2fc85f7a0b37de53b746828f9d239fcbda59df6fe11261",
+      "size": 156905472
+    },
+    {
+      "name": "Paperwork-0.46.14-x64.msi.sha256",
+      "sha256": "82220ea7048f60ffdef91c8fdfa8f4b6b986339ea9248f0c3d796fd3d6d344c9",
+      "size": 92
+    },
+    {
+      "name": "paperwork-windows-beta.json",
+      "sha256": "b43e37e910cb2a3f693bf78c612c95bd164cee1c3aa037d960d060371b6cd15c",
+      "size": 564
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "c66f3ccb43a7578e62fdb1f5253dde06e0c607bd5f32888c6324fd812d4bf531",
+      "size": 374
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES.md",
+      "sha256": "21b0e614d7a59f21df6a84567f91ed5b893f3b27df63193654bfd0db4a554e97",
+      "size": 13530
+    }
+  ],
+  "publication_run_id": "50551811114",
+  "build_artifact_digest": "sha256:90d4a8f42b117b41390e88abbb22825349b74c95c6a6c5ce81702b55efad4754"
+}
