@@ -1,40 +1,34 @@
-# Paperwork for Windows (beta installers)
+# Paperwork for Windows
 
-This repository hosts the Windows installers of
-[Paperwork](https://paperwork.kombify.io) by kombify. It contains release
-metadata and binary installers only. The source code is not published here.
+[Paperwork](https://paperwork.kombify.io) brings your mail, calendar, tasks and
+documents into one place. This repository holds the Windows installers. The
+source code is not published here.
 
 ## Download
 
-Every version is a GitHub release with the tag `windows-v<VERSION>`. It
-contains:
+**[Download Paperwork for Windows](https://github.com/kombifyio/Paperwork-Desktop/releases/download/windows-beta/Paperwork-x64.msi)**
+(beta, Windows 10 and 11, x64). The link always leads to the newest version.
 
-- `Paperwork-<VERSION>-x64.msi`: the installer (per machine, Windows 10/11 x64)
-- `SHA256SUMS.txt` and `Paperwork-<VERSION>-x64.msi.sha256`: checksums
-- `paperwork-windows-v<VERSION>-receipt.json`: the release receipt (version,
-  asset digests, source revision)
-- `UNSIGNED-WINDOWS-RELEASE.txt` and `THIRD-PARTY-NOTICES.md`
+1. Open the downloaded file. Paperwork installs for your Windows account and
+   needs no administrator rights.
+2. Open **Paperwork** from the Start menu.
+3. Choose where it runs: with your kombify account, or on this computer
+   without an account.
 
-The release `windows-beta` always carries `paperwork-windows-beta.json`, the
-signed update manifest that installed copies of Paperwork read to find the
-current beta version.
+Paperwork offers a new version in its account menu. To remove it, open Windows **Settings**, **Apps**,
+**Installed apps**. Your documents and settings stay on the computer.
 
-## Unsigned beta
+## Check the download
 
-The installers are intentionally not Authenticode-signed, so Windows
-SmartScreen may warn before the first start. Verify the download against its
-checksum instead:
+The installer is signed. In the file's **Properties**, the tab **Digital
+Signatures** shows `MARCEL KOMBAECHER, Softwaredevelopkment`.
 
-```powershell
-(Get-FileHash .\Paperwork-<VERSION>-x64.msi -Algorithm SHA256).Hash.ToLower()
-```
+Every version also has its own release, `windows-v<VERSION>`, with the
+installer, its checksums (`SHA256SUMS.txt`), the release receipt and the
+notices for the software it contains. The release `windows-beta` carries the
+newest installer and the signed file that installed copies read to find it.
 
-The result must equal the value in `SHA256SUMS.txt` of the same release.
-Installed copies of Paperwork verify updates themselves: they accept only an
-update manifest with a valid Ed25519 signature, and they check the size and
-SHA-256 of the installer before it runs.
+## Help
 
-## Support
-
-Use Paperwork itself or https://paperwork.kombify.io for help. This
-repository does not accept issues or pull requests.
+Use Paperwork itself or https://kombify.io/support. This repository does not
+accept issues or pull requests.
